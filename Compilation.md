@@ -1,4 +1,3 @@
-# Compilation:
 Dans le répertoire outil se trouve deux exécutables portant le doux nom de compilation (x86 et x64).
 Cet outil vous facilite la vie lorsque vous modifierez les sources du mod.
 
