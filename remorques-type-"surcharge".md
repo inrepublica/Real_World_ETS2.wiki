@@ -1,4 +1,4 @@
-# Remorque porte air conditionné portable:
+# Remorque air conditionné portable:
 Remplace le logo fictif des modules air conditionné par un vrai logo:
 ![Imgur](http://i.imgur.com/38kpaxi.png)
 
