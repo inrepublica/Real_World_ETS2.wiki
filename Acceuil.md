@@ -1,2 +1,2 @@
-* [Présentation]
-* [Fonctionnement]
+* [[Présentation]]
+* [[Fonctionnement]]
