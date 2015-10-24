@@ -3,3 +3,7 @@ Le but originel de ce mod est d'augmenter le réalisme sur le jeu vidéo Europea
 Le deuxième point, c'est que souvent les moddeurs ne libèrent pas les sources de leurs créations. Ici, vous trouverez dans le répertoire source L'ENSEMBLE des ressources qui ont permis de réaliser ce mod.
 
 Le troisième point c'est qu'en partageant les ressources, nous espérons entrainer d'autres moddeurs à participer et à enrichir ce mod.
+
+# Menu:
+* [[Fonctionnement]]
+* [[Outil Compilation]]
