@@ -42,3 +42,6 @@ Fichiers modifiés:
 
 Sources:
 * _Sources\Camions\Skins\Normandie\*.* (un pdn pour le logo dans le menu, un pdn par camion, un svg par camion)_
+
+Commentaire:
+Cette peinture utilise un template alternatif (alternate uv map). Pour spécifier son utilisation il faut passer le paramètre alternate_uv à "true" dans le fichier normandie.ssi.
