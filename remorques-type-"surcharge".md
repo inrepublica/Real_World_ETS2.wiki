@@ -8,5 +8,5 @@ Fichiers modifiés:
 * _Binaires\vehicle\trailer_eu\overweight\cargo_aircond_c.dlc_trailers.dds_
 
 Sources:
-* _Sources\Remorques\surcharge\cargo_aircond_c.dlc_trailers.psd_
-* _Sources\Remorques\surcharge\logo lennox.svg_
+* _Sources\Remorques\surcharge\cargo_aircond_c.dlc_trailers.psd (fichier photoshop contenant un calque remorque "vierge" et un calque logo)_
+* _Sources\Remorques\surcharge\logo lennox.svg (image vectorielle du logo lennox)_
