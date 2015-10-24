@@ -1,3 +1,3 @@
-* Peintures extérieur pour vos camions
+* Peintures extérieures pour vos camions
 * Intérieur de vos camions
-* Décorations intérieur de vos camions
+* Décorations intérieures de vos camions
