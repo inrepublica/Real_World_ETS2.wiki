@@ -7,4 +7,4 @@ Le troisième point c'est qu'en partageant les ressources, nous espérons entrai
 # Menu:
 * [[Fonctionnement]]
 * [[Les modifications]]
-* [[Outil Compilation]]
+* [[Les outils]]
