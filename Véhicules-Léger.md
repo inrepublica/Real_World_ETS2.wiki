@@ -1,6 +1,6 @@
 # Audi A3:
 Modifications pour intégrer le logo aux anneaux sur le VL d'origine (avant, arrière, volant):
-!
+![Imgur](http://i.imgur.com/ZawGMVB.jpg)
 Auteurs: _Clark17_
 
 Fichiers modifiés: 
