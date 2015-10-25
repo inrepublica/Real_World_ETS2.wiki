@@ -2,7 +2,7 @@
 Ici sont regroupés les peintures pas forcément réaliste mais sympathique pour améliorer votre camion!
 
 ## Areva
-Peinture aux couleurs de l'entreprise Areva:
+Peinture aux couleurs de l'entreprise Areva, disponible pour Renault et Volvo:
 ![Imgur](http://i.imgur.com/VrKwTiR.png)
 
 Auteurs: _Clark17_
@@ -16,7 +16,7 @@ Sources:
 * _Sources\Camions\Skins\Areva\*.* (un pdn pour le logo dans le menu, un pdn par camion, un svg par camion)_
 
 ## Gulf
-Camion aux couleurs de la marque gulf:
+Camion aux couleurs de la marque gulf, disponible pour Renault:
 ![Imgur](http://i.imgur.com/dCmgNNf.png)
 
 Auteurs: _Clark17_
@@ -30,7 +30,7 @@ Sources:
 * _Sources\Camions\Skins\Gulf\*.* (un pdn pour le logo dans le menu, un pdn par camion, un svg par camion)_
 
 ## Normandie
-Camion aux couleurs de la Normandie:
+Camion aux couleurs de la Normandie, disponible pour Renault Magnum:
 ![Imgur](http://i.imgur.com/7leaSC9.jpg)
 
 Auteurs: _Clark17_
