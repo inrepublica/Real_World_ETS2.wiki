@@ -5,8 +5,8 @@ Remplace le logo fictif des modules air conditionné par un vrai logo:
 Auteurs: _Clark17_
 
 Fichiers modifiés: 
-* _Binaires\vehicle\trailer_eu\overweight\cargo_aircond_c.dlc_trailers.dds_
+* _Binaires\vehicle\truck\iveco_stralis\interior\dashboard.dds_
+* _Binaires\vehicle\truck\iveco_stralis\interior\uk\dashboard.dds (cabine en version uk, attention l'emplacement du gps est à l'envers)_
 
 Sources:
-* _Sources\Remorques\surcharge\cargo_aircond_c.dlc_trailers.psd (fichier photoshop contenant un calque remorque "vierge" et un calque logo)_
-* _Sources\Remorques\surcharge\logo lennox.svg (image vectorielle du logo lennox)_
+* _Sources\Camions\Intérieur\Iveco Stralis\*.* (Image en psd multi-calques, logos en vectorielles *.svg)_
