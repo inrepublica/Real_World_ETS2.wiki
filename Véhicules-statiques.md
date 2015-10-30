@@ -1,4 +1,4 @@
-* Rétrocaveuse Cat 422E:
+# Rétrocaveuse Cat 422E:
 Remplace le logo fictif de la rétrocaveuse caterpillar 422E:
 ![Imgur](http://i.imgur.com/0md1nt3.jpg)
 
