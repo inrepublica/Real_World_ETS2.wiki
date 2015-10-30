@@ -1,4 +1,3 @@
-# Usine Skoda:
 Modifie les textures de l'usine Skoda à prague.
 Deux panneau indiquant l'usine, le logo circulaire à l'entrée, le portail.
 ![Imgur](http://i.imgur.com/zpw21ru.jpg)
