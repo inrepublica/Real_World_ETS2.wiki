@@ -1,2 +1,2 @@
-* [[type "surcharge"]]
+* [[remorque type "surcharge"]]
 * [[type "compagnie"]]
