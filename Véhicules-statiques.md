@@ -13,7 +13,7 @@ Sources:
 
 # Remorque chargeuse sur pneus:
 Remplace le logo fictif de la chargeuse sur pneus caterpillar 938G:
-![Imgur](http://i.imgur.com/LrWRX4a.jpg)
+![Imgur](http://i.imgur.com/k5XvZrS.jpg)
 
 Auteurs: _Clark17_
 
